@@ -28,7 +28,7 @@ path = "src/main.rs"
 [dependencies]
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
-jsonschema = "0.33"
+jsonschema = "0.37"
 mimetype-detector = "0.2"
 rayon = "1"
 serde = { version = "1", features = ["derive"] }
