@@ -692,9 +692,9 @@ checksum = "f52b00d39961fc5b2736ea853c9cc86238e165017a493d1d5c8eac6bdc4cc273"
 
 [[package]]
 name = "mimetype-detector"
-version = "0.2.6"
+version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e825170cc144800aa3a949f2260e26d54e67010eb81db98c3c128367d87936ee"
+checksum = "c25c9af522e932457e6594e8f68bd6ae27efc9a4507e25a863ff30bb94dd469a"
 
 [[package]]
 name = "mio"
